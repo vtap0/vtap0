@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-label="gesture-tetris: a falling-block game played with hand gestures in the browser">
+<style>
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
+  .up { animation: up .8s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+  .fall { animation: fall 3.2s cubic-bezier(.5,0,.7,1) infinite; }
+  @keyframes fall { 0% { transform: translateY(-84px); opacity: 0; } 10% { opacity: 1; } 70%,100% { transform: none; } }
+</style>
+<defs><clipPath id="b"><rect x="30" y="20" width="98" height="126" rx="6"/></clipPath></defs>
+<rect x=".5" y=".5" width="899" height="159" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="29.5" y="19.5" width="99" height="127" rx="6" fill="#161b22" stroke="#30363d"/>
+<g clip-path="url(#b)"><rect x="31" y="133" width="12" height="12" rx="3" fill="#a78bfa"/><rect x="45" y="133" width="12" height="12" rx="3" fill="#a78bfa"/><rect x="59" y="133" width="12" height="12" rx="3" fill="#22d3ee"/><rect x="73" y="133" width="12" height="12" rx="3" fill="#22d3ee"/><rect x="101" y="133" width="12" height="12" rx="3" fill="#fbbf24"/><rect x="115" y="133" width="12" height="12" rx="3" fill="#fbbf24"/><rect x="31" y="119" width="12" height="12" rx="3" fill="#a78bfa"/><rect x="59" y="119" width="12" height="12" rx="3" fill="#22d3ee"/><rect x="101" y="119" width="12" height="12" rx="3" fill="#fbbf24"/><rect x="115" y="119" width="12" height="12" rx="3" fill="#22d3ee"/><rect x="115" y="105" width="12" height="12" rx="3" fill="#22d3ee"/>
+  <g class="fall"><rect x="73" y="105" width="12" height="12" rx="3" fill="#fbbf24"/><rect x="87" y="105" width="12" height="12" rx="3" fill="#fbbf24"/><rect x="87" y="119" width="12" height="12" rx="3" fill="#fbbf24"/><rect x="87" y="133" width="12" height="12" rx="3" fill="#fbbf24"/></g>
+</g>
+<text x="200" y="52" class="sans" font-size="24" font-weight="700" fill="#e6edf3">gesture-tetris</text>
+<text class="sans" font-size="14.5" fill="#8b949e"><tspan x="200" y="78">A falling-block game you play with hand gestures</tspan><tspan x="200" y="96">in front of a webcam, right in the browser.</tspan></text>
+<rect x="200" y="106" width="90" height="24" rx="12" fill="none" stroke="#30363d"/><text x="245" y="122" text-anchor="middle" class="mono" font-size="12" fill="#8b949e">JavaScript</text><rect x="298.0" y="106" width="83" height="24" rx="12" fill="none" stroke="#30363d"/><text x="339" y="122" text-anchor="middle" class="mono" font-size="12" fill="#8b949e">MediaPipe</text><rect x="388.6" y="106" width="60" height="24" rx="12" fill="none" stroke="#30363d"/><text x="419" y="122" text-anchor="middle" class="mono" font-size="12" fill="#8b949e">webcam</text>
+<text x="866" y="52" text-anchor="end" class="mono" font-size="13" fill="#22d3ee">play it →</text>
+</svg>

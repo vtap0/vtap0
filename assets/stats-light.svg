@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img" aria-label="100+ mandibular canals and 200+ optic canals segmented by hand; 4 3D imaging tools">
+<style>
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
+  .up { animation: up .8s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g class="up" style="animation-delay:0.00s">
+  <rect x="0.5" y=".5" width="291" height="107" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="20" y="22" width="4" height="64" rx="2" fill="#0891b2"/>
+  <text x="38" y="58" class="sans" font-size="34" font-weight="700" fill="#0891b2">100+</text>
+  <text x="38" y="78" class="sans" font-size="13.5" font-weight="600" fill="#1f2328">mandibular canals</text>
+  <text x="38" y="96" class="sans" font-size="12" fill="#59636e">segmented by hand in CBCT</text>
+</g>
+<g class="up" style="animation-delay:0.12s">
+  <rect x="304.5" y=".5" width="291" height="107" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="324" y="22" width="4" height="64" rx="2" fill="#d97706"/>
+  <text x="342" y="58" class="sans" font-size="34" font-weight="700" fill="#d97706">200+</text>
+  <text x="342" y="78" class="sans" font-size="13.5" font-weight="600" fill="#1f2328">optic canals</text>
+  <text x="342" y="96" class="sans" font-size="12" fill="#59636e">segmented by hand in CBCT</text>
+</g>
+<g class="up" style="animation-delay:0.24s">
+  <rect x="608.5" y=".5" width="291" height="107" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="628" y="22" width="4" height="64" rx="2" fill="#7c3aed"/>
+  <text x="646" y="58" class="sans" font-size="34" font-weight="700" fill="#7c3aed">4</text>
+  <text x="646" y="78" class="sans" font-size="13.5" font-weight="600" fill="#1f2328">3D imaging tools</text>
+  <text x="646" y="96" class="sans" font-size="12" fill="#59636e">ITK-SNAP · Slicer · Brainlab · Mimics</text>
+</g>
+</svg>
